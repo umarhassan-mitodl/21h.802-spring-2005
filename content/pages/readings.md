@@ -45,9 +45,9 @@ Levine, Robert M. "Vargas's Incomplete Revolution." In *Father of the Poor? Varg
 
 Lockwood, Lee. "A North American Journalist Interviews Castro." In *People and Issues in Latin American History from Independence to the Present*. 2nd ed. Edited by Lewis Hanke, and Jane M. Rausch. Princeton, NJ: Markus Wiener, 1999, pp. 326-45. ISBN: 9781558761957.
 
-Marquez, Gabriel García. "[The Solitude of Latin America: Nobel Address, 1982](https://www.nobelprize.org/prizes/literature/1982/marquez/lecture/)."
+Marquez, Gabriel García. "{{% resource_link "2b817ca2-9131-4cfa-91cf-382c38a8dc4f" "The Solitude of Latin America: Nobel Address, 1982" %}}."
 
-Orozco, José Clemente. [*The Epic of American Civilization*](https://www.nps.gov/places/the-epic-of-american-civilization-murals.htm).
+Orozco, José Clemente. {{% resource_link "0f60e967-5903-4b5c-aa38-070a3096cb75" "*The Epic of American Civilization*" %}}.
 
 Perón, Eva. "My Mission in Life." In *People and Issues in Latin American History from Independence to the Present*. 2nd ed. Edited by Lewis Hanke, and Jane M. Rausch. Princeton, NJ: Markus Wiener, 1999, pp. 251-69. ISBN: 9781558761957.
 
@@ -59,9 +59,9 @@ Williams, Daryle. "Museums and Memory." In *Culture Wars in Brazil: The First Va
 
 ## Films
 
-Bradbury, David. [*Fond Memories of Cuba*](http://www.imdb.com/title/tt0432854/) (Australia, 2002, 77 min).
+Bradbury, David. {{% resource_link "cb6d4ede-7c8c-4673-99f3-45f0da4422aa" "*Fond Memories of Cuba*" %}} (Australia, 2002, 77 min).
 
-Guzman, Patricio. [*The Battle of Chile*](http://www.imdb.com/title/tt0072685/) (1975, excerpts).
+Guzman, Patricio. {{% resource_link "c4e8ca01-a81f-4f51-a9af-894fd4de2950" "*The Battle of Chile*" %}} (1975, excerpts).
 
 Films for the Humanities and Sciences. *Televangelism in Brazil* (1999).
 
