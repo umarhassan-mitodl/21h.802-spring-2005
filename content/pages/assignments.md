@@ -2,8 +2,6 @@
 content_type: page
 description: This includes a complete set of homework exercises to test students understanding
   of course material.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 ocw_type: CourseSection

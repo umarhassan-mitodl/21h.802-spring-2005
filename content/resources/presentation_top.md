@@ -5,8 +5,6 @@ description: This resource includes the guidelines for the oral report which is 
 file: /courses/21h-802-modern-latin-america-1808-present-revolution-dictatorship-democracy-spring-2005/10093bf1d18a240359dcdec282e6f049_presentation_top.pdf
 file_size: 114885
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

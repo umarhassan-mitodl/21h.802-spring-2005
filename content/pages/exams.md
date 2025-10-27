@@ -1,8 +1,6 @@
 ---
 content_type: page
 description: This includes a quiz on maps and a comprehensive final exam.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Exams
 ocw_type: CourseSection
